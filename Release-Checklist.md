@@ -3,7 +3,7 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 *Hint: Copy this template to your release pull request.*
 
 ## New Environment Variables
-*(Optional Section) Lists any new runtime environment variables that will be introduced in this release. Also, a gentle reminder to ensure that any new environment variables are documented in our `README.md`.
+*(Optional Section) Lists any new runtime environment variables that will be introduced in this release. Also, a gentle reminder to ensure that any new environment variables are documented in our `README.md`.*
 - [ ] `env_var`: env var details
 
 ## Home page
