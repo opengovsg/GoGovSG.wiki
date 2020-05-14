@@ -1,0 +1,66 @@
+Woohoo, it is cut release season again. Before we roll out all those cool new features and/or fixes, we need to do some regression testing to make sure the core functionality of our app is still working as intended. This page provides a template list of tests that needs to be conducted before the release.
+
+*Hint: Copy this template to your release pull request.*
+
+## New Environment Variables
+*(Optional Section) Lists any new runtime environment variables that will be introduced in this release. Also, a gentle reminder to ensure that any new environment variables are documented in our `README.md`.
+- [ ] `env_var`: env var details
+
+## Home page
+- [ ] The landing page graphic should animate example short urls correctly.
+
+## Login page
+- [ ] It should respond with invalid email when email does not end with .gov.sg
+- [ ] Invalid OTP should not log the user in
+- [ ] Valid OTP should log the user in
+- [ ] Resend OTP should send a new OTP to user, and invalidate previous OTP
+- [ ] After trying to enter wrong OTP 3 times, it should respond with OTP not found/expired (a new OTP must be requested)
+- [ ] Visiting /user should redirect to login page when not logged in
+
+## Sessions
+- [ ] Shows the homepage if user does not have an existing session
+- [ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)
+
+## URL creation
+- [ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed
+- [ ] It should show the new short url on the users’ links table when a new link is created
+- [ ] It should close the create url modal on user page when a new link is created
+- [ ] It should prevent creation of short urls pointing to long urls hosted on blacklisted domains
+
+## URL Searching and Download
+- [ ] Searching on the user page search bar shows links that are relevant to the search term.
+- [ ] Clicking on the download button downloads all link currently shown in the links table as a `.csv` file.
+
+## Transition page
+*You may need to clear your cookies before testing this segment.*
+- [ ] Accessing a short link for the first time shows the transition page.
+- [ ] Clicking on the "Proceed to your page" button redirects user from the transition page to the correct destination long url.
+- [ ] Visiting the same short link again does not show the transition page.
+
+## Redirection
+- [ ] It should redirect to the long url when short url is active
+- [ ] It should redirect to a 404 page when short url is inactive
+- [ ] On google analytics, a page view should be recorded for a successful redirection - Page Path: short url , Page Title: long url (Reports > Realtime > Content > Pageviews)
+
+## Editing and Toaster logic
+- [ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)
+- [ ] It should redirect to the amended url immediately when the long url is changed (any caching for that short url is cleared)
+- [ ] Url is updated/saved when user enters a new url, then click away from the input field
+- [ ] Url is updated/saved when user enters a new url, then keys “Enter”
+- [ ] Url is reverts to original when user enters a new url, then keys “Escape”
+- [ ] Error validation (red underline + helperText) appears when value in edit long url textfield is invalid
+- [ ] Info Toaster (teal/grey coloured) appears when url is saved
+- [ ] Error Toaster (red coloured) appears when input url is invalid
+- [ ] Toasters to disappear when user clicks on the X only
+- [ ] Toasters to disappear after 5sec
+- [ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)
+
+## QR
+- [ ] Scan the QR code to check that it points to the correct long url
+- [ ] Downloaded PNG QR code should be of 1000px x 1000px
+- [ ] Downloaded SVG QR code should work
+- [ ] QR Code should scale as per screen size (width below 600px to scale smaller accordingly)
+- [ ] On mobile browsers: Download PNG button > open in new tab > should return a PNG image
+
+## Logging
+- [ ] UrlHistory table is populated in database
