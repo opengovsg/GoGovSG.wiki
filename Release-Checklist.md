@@ -23,6 +23,7 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)
 
 ## URL creation
+- [ ] The create url modal opens when the "Create link" button is clicked.
 - [ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed
 - [ ] It should show the new short url on the users’ links table when a new link is created
 - [ ] It should close the create url modal on user page when a new link is created
@@ -43,14 +44,17 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] It should redirect to a 404 page when short url is inactive
 - [ ] On google analytics, a page view should be recorded for a successful redirection - Page Path: short url , Page Title: long url (Reports > Realtime > Content > Pageviews)
 
-## Editing and Toaster logic
+## Drawer, Editing and Toaster logic
 - [ ] Drawer should open with the correct long url and state when a short url row is clicked
+- [ ] Drawer can be closed on clickaway or when the close button is clicked.
 - [ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)
 - [ ] It should redirect to the amended url immediately when the long url is changed (any caching for that short url is cleared)
 - [ ] Url is updated/saved when user enters a new url, then clicks "save"
 - [ ] Url is reverts to original when user enters a new url, then re-opens the drawer without clicking "save"
 - [ ] Error validation (red underline + helperText) appears when value in edit long url textfield is invalid
 - [ ] "Save" button is disabled (grey and unclickable) when value in edit long url textfield is invalid
+- [ ] Unsuccessful link transfers do not close the drawer.
+- [ ] Successful link transfers closes the drawer.
 - [ ] Info Toaster (teal/grey coloured) appears when url is saved
 - [ ] Toasters to disappear when user clicks on the X only
 - [ ] Toasters to disappear after 5sec
