@@ -62,5 +62,12 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
 - [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
 
+## Sort & Filter
+- [ ] Clicking on the button at the end of the search input should open the sort and filter panel
+- [ ] Links should be sorted by their last update time in descending order when enabling sort by `Last Updated` and clicking apply 
+- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of clicks` and clicking apply 
+- [ ] Inactive links should be filtered out by checking only `Active` and clicking apply
+- [ ] Active links should be filtered out by checking only `Inactive` and clicking apply
+
 ## Logging
 - [ ] UrlHistory table is populated in database
