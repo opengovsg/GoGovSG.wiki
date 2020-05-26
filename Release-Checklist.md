@@ -8,6 +8,7 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 
 ## Home page
 - [ ] The landing page graphic should animate example short urls correctly.
+- [ ] The landing page should have no mention of file upload yet.
 
 ## Login page
 - [ ] It should respond with invalid email when email does not end with .gov.sg
