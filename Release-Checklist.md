@@ -72,6 +72,9 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of clicks` and clicking apply 
 - [ ] Inactive links should be filtered out by checking only `Active` and clicking apply
 - [ ] Active links should be filtered out by checking only `Inactive` and clicking apply
+- [ ] Panel should be closed when clicking outside of it
+- [ ] Panel should be closed and links sorted by last updated time with no filtering after clicking on reset
+- [ ] Panel should be closed when apply is clicked
 
 ## Logging
 - [ ] UrlHistory table is populated in database
