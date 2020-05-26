@@ -44,24 +44,23 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] On google analytics, a page view should be recorded for a successful redirection - Page Path: short url , Page Title: long url (Reports > Realtime > Content > Pageviews)
 
 ## Editing and Toaster logic
+- [ ] Drawer should open with the correct long url and state when a short url row is clicked
 - [ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)
 - [ ] It should redirect to the amended url immediately when the long url is changed (any caching for that short url is cleared)
-- [ ] Url is updated/saved when user enters a new url, then click away from the input field
-- [ ] Url is updated/saved when user enters a new url, then keys “Enter”
-- [ ] Url is reverts to original when user enters a new url, then keys “Escape”
+- [ ] Url is updated/saved when user enters a new url, then clicks "save"
+- [ ] Url is reverts to original when user enters a new url, then re-opens the drawer without clicking "save"
 - [ ] Error validation (red underline + helperText) appears when value in edit long url textfield is invalid
+- [ ] "Save" button is disabled (grey and unclickable) when value in edit long url textfield is invalid
 - [ ] Info Toaster (teal/grey coloured) appears when url is saved
-- [ ] Error Toaster (red coloured) appears when input url is invalid
 - [ ] Toasters to disappear when user clicks on the X only
 - [ ] Toasters to disappear after 5sec
 - [ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)
 
 ## QR
-- [ ] Scan the QR code to check that it points to the correct long url
 - [ ] Downloaded PNG QR code should be of 1000px x 1000px
 - [ ] Downloaded SVG QR code should work
-- [ ] QR Code should scale as per screen size (width below 600px to scale smaller accordingly)
-- [ ] On mobile browsers: Download PNG button > open in new tab > should return a PNG image
+- [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
+- [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
 
 ## Logging
 - [ ] UrlHistory table is populated in database
