@@ -63,6 +63,7 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 ## QR
 - [ ] Downloaded PNG QR code should be of 1000px x 1000px
 - [ ] Downloaded SVG QR code should work
+- [ ] PNG and SVG QR codes can be downloaded on IE11
 - [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
 - [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
 
