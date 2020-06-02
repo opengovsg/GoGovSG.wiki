@@ -8,10 +8,11 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 
 ## Home page
 - [ ] The landing page graphic should animate example short urls correctly.
-- [ ] The landing page should have no mention of file upload yet.
+- [ ] The landing page should have file upload under features.
 
 ## Login page
 - [ ] It should respond with invalid email when email does not end with .gov.sg
+- [ ] It should not allow submission when email is invalid
 - [ ] Invalid OTP should not log the user in
 - [ ] Valid OTP should log the user in
 - [ ] Resend OTP should send a new OTP to user, and invalidate previous OTP
@@ -26,8 +27,10 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] The create url modal opens when the "Create link" button is clicked.
 - [ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed
 - [ ] It should show the new short url on the users’ links table when a new link is created
+- [ ] The new short url should be highlighted on the users' links table when a new link is created
 - [ ] It should close the create url modal on user page when a new link is created
 - [ ] It should prevent creation of short urls pointing to long urls hosted on blacklisted domains
+- [ ] It should show an success snackbar when a new url has been added
 
 ## URL Searching and Download
 - [ ] Searching on the user page search bar shows links that are relevant to the search term.
@@ -49,13 +52,14 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Drawer can be closed on clickaway or when the close button is clicked.
 - [ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)
 - [ ] It should redirect to the amended url immediately when the long url is changed (any caching for that short url is cleared)
+- [ ] It should show a success snackbar when long url is changed
+- [ ] It should show a success snackbar when link is transferred to another user.
 - [ ] Url is updated/saved when user enters a new url, then clicks "save"
 - [ ] Url is reverts to original when user enters a new url, then re-opens the drawer without clicking "save"
 - [ ] Error validation (red underline + helperText) appears when value in edit long url textfield is invalid
 - [ ] "Save" button is disabled (grey and unclickable) when value in edit long url textfield is invalid
 - [ ] Unsuccessful link transfers do not close the drawer.
 - [ ] Successful link transfers closes the drawer.
-- [ ] Info Toaster (teal/grey coloured) appears when url is saved
 - [ ] Toasters to disappear when user clicks on the X only
 - [ ] Toasters to disappear after 5sec
 - [ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)
@@ -73,8 +77,10 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of clicks` and clicking apply 
 - [ ] Inactive links should be filtered out by checking only `Active` and clicking apply
 - [ ] Active links should be filtered out by checking only `Inactive` and clicking apply
+- [ ] File links should be filtered out by checking only `Link` and clicking apply
+- [ ] Non-file links should be filtered out by checking only `File` and clicking apply
 - [ ] Panel should be closed when clicking outside of it
-- [ ] Panel should be closed and links sorted by last updated time with no filtering after clicking on reset
+- [ ] Panel should be closed and links sorted by last updated time with no filtering after clicking on reset. All links and files should be visible.
 - [ ] Panel should be closed when apply is clicked
 
 ## Logging
