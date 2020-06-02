@@ -31,6 +31,12 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] It should close the create url modal on user page when a new link is created
 - [ ] It should prevent creation of short urls pointing to long urls hosted on blacklisted domains
 - [ ] It should show an success snackbar when a new url has been added
+- [ ] It should show a error below the file input when a file larger than 10MB is chosen
+- [ ] It should disable the submit button when a file larger than 10MB is chosen
+- [ ] It should show the short url on users' link table when a new file link is created
+- [ ] The new short url should be highlighted on the users' links table when a new file link is created
+- [ ] It should close the create url modal on user page when a new file link is created
+- [ ] It should show an success snackbar when a new file link has been added
 
 ## URL Searching and Download
 - [ ] Searching on the user page search bar shows links that are relevant to the search term.
