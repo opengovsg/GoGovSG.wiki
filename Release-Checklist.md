@@ -88,6 +88,7 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Panel should be closed when clicking outside of it
 - [ ] Panel should be closed and links sorted by last updated time with no filtering after clicking on reset. All links and files should be visible.
 - [ ] Panel should be closed when apply is clicked
+- [ ] It should reset the table to page 1 when apply is clicked
 
 ## Logging
 - [ ] UrlHistory table is populated in database
