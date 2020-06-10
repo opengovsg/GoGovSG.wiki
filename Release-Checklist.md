@@ -73,7 +73,7 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)
 
 ## QR
-- [ ] Downloaded PNG QR code should be of 1000px x 1000px
+- [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
 - [ ] Downloaded SVG QR code should work
 - [ ] PNG and SVG QR codes can be downloaded on IE11
 - [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
