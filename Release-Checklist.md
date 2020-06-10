@@ -58,6 +58,8 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Drawer can be closed on clickaway or when the close button is clicked.
 - [ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)
 - [ ] It should redirect to the amended url immediately when the long url is changed (any caching for that short url is cleared)
+- [ ] It should redirect to the amended file immediately when the file is replaced (any caching for that short url is cleared)
+- [ ] It should show an error and not amend the file when a file of size >10mb is selected on replace file
 - [ ] It should show a success snackbar when long url is changed
 - [ ] It should show a success snackbar when link is transferred to another user.
 - [ ] Url is updated/saved when user enters a new url, then clicks "save"
