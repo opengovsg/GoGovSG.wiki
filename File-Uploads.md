@@ -18,4 +18,14 @@ In light of the constraints and S3 configuration, the file upload process is to 
 ## Ensuring atomicity
 The fact that this upload operation spans multiple services necessitates a guarantee on atomicity. We would not want shortlinks pointing to nonexistent S3 objects, and neither should there be any orphaned S3 objects that do not belong to a shortlink.
 
-## To be Continued
+## Option 1: Client-side upload
+One option we considered was to let the upload task be done directly from the client. This would entail the following steps:
+1) Client makes a regular request to create a link. This would count as a reservation of the shortlink.
+2) Client requests a pre-signed URL from the server, which will allow the client to send an authorised upload request to S3.
+3) Client makes another API call to the server to trigger an S3 update of the ACL.
+
+**Benefits**: Having the upload operation done from the client would save bandwidth usage since the binary data goes directly to the S3 bucket.
+
+**Problems encountered**: Difficult, if not impossible to guaranteed atomicity in this entire upload operation because of constraint 2, which states that deletion of shortlinks are not allowed. If something goes wrong with step 2 or 3, constraint 2 makes it impossible to roll back the creation of the shortlink.
+
+## Option 2: Server-side upload
