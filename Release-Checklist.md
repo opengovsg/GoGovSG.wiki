@@ -94,3 +94,6 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 
 ## Logging
 - [ ] UrlHistory table is populated in database
+- [ ] GA is updated with transition-page served event when transition-page is served.
+- [ ] GA is updated with transition-page loaded event when transition-page is rendered.
+- [ ] GA is updated with transition-page proceeded event when proceed button on transition-page is clicked.
