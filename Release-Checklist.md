@@ -71,6 +71,10 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] Toasters to disappear when user clicks on the X only
 - [ ] Toasters to disappear after 5sec
 - [ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)
+- [ ] It should not allow foreign characters in the description field
+- [ ] It should allow saving of description/contact as long as one of them is changed
+- [ ] It should allow saving of a blank description or contact
+- [ ] It should not allow contact emails which are not valid *.gov.sg emails
 
 ## QR
 - [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
