@@ -19,6 +19,10 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 - [ ] After trying to enter wrong OTP 3 times, it should respond with OTP not found/expired (a new OTP must be requested)
 - [ ] Visiting /user should redirect to login page when not logged in
 
+## User page
+- [ ] IE11 banner appears on top when accessed via IE11 browser
+- [ ] User message banner appears on top when USER_MESSAGE env var is set
+
 ## Sessions
 - [ ] Shows the homepage if user does not have an existing session
 - [ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)
