@@ -2,13 +2,15 @@ Woohoo, it is cut release season again. Before we roll out all those cool new fe
 
 *Hint: Copy this template to your release pull request.*
 
+**Before going through the tests, please clear your cookies**
+
 ## New Environment Variables
 *(Optional Section) Lists any new runtime environment variables that will be introduced in this release. Also, a gentle reminder to ensure that any new environment variables are documented in our `README.md`.*
 - [ ] `env_var`: env var details
 
 ## Home page
-- [ ] The landing page graphic should animate example short urls correctly.
-- [ ] The landing page should have file upload under features.
+- [ ] The landing page graphic should animate example short urls correctly
+- [ ] The landing page should have file upload under features
 
 ## Login page
 - [ ] It should respond with invalid email when email does not end with .gov.sg
