@@ -1,4 +1,4 @@
-Woohoo, it is cut release season again. Before we roll out all those cool new features and/or fixes, we need to do some regression testing to make sure the core functionality of our app is still working as intended. This page provides a template list of tests that needs to be conducted before the release.
+Before we roll out new features and/or fixes, we need to do some regression testing to make sure the core functionality of our app is still working as intended. This page provides a template list of tests that needs to be conducted before the release.
 
 *Hint: Copy this template to your release pull request.*
 
