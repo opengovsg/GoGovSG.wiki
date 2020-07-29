@@ -112,6 +112,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 ## Search
 - [ ] It should change the url in the address bar after the user stops typing in the search input box
 - [ ] It should show search results after the user types in a search query
+- [ ] It should redirect to long url when a result is clicked
 - [ ] It should show search results in order of relevance when relevance sort order is chosen
 - [ ] It should show search results in order of recency when recency sort order is chosen
 - [ ] It should show search results in order of popularity when popularity sort order is chosen
