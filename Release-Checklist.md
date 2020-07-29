@@ -39,6 +39,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] It should show an success snackbar when a new url has been added
 - [ ] It should show a error below the file input when a file larger than 10MB is chosen
 - [ ] It should disable the submit button when a file larger than 10MB is chosen
+- [ ] It should prevent uploading when a malicious file is submitted
 - [ ] It should show the short url on users' link table when a new file link is created
 - [ ] The new short url should be highlighted on the users' links table when a new file link is created
 - [ ] It should close the create url modal on user page when a new file link is created
