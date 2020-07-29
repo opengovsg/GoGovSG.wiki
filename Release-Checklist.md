@@ -10,7 +10,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 
 ## Home page
 - [ ] The landing page graphic should animate example short urls correctly
-- [ ] The landing page should have file upload under features
+- [ ] The landing page should have no link to search
 
 ## Login page
 - [ ] It should respond with invalid email when email does not end with .gov.sg
@@ -108,3 +108,12 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] GA is updated with transition-page loaded event when transition-page is rendered.
 - [ ] GA is updated with transition-page proceeded event when proceed button on transition-page is clicked.
 - [ ] Url statistics are updated when a link is clicked (`daily_stats`, `devices_stats`, `weekday_stats`).
+
+## Search
+- [ ] It should change the url in the address bar after the user stops typing in the search input box
+- [ ] It should show search results after the user types in a search query
+- [ ] It should show search results in order of relevance when relevance sort order is chosen
+- [ ] It should show search results in order of recency when recency sort order is chosen
+- [ ] It should show search results in order of popularity when popularity sort order is chosen
+- [ ] It should reset to page 1 after new search results are retrieved
+- [ ] It should change number of rows per page after it has been changed in the drop down menu
