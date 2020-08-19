@@ -13,6 +13,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] The landing page should have no link to search
 
 ## Login page
+- [ ] OTP email should contain requestor's IP address
 - [ ] It should respond with invalid email when email does not end with .gov.sg
 - [ ] It should not allow submission when email is invalid
 - [ ] Invalid OTP should not log the user in
@@ -51,6 +52,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 
 ## Transition page
 *You may need to clear your cookies before testing this segment.*
+- [ ] Accessing a short link with a trailing slash should not result in a broken transition page.
 - [ ] Accessing a short link for the first time shows the transition page.
 - [ ] After 8 seconds, user is redirected from the transition page to the correct destination long url.
 - [ ] Visiting the same short link again does not show the transition page.
