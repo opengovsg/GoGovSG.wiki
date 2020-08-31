@@ -29,3 +29,9 @@ One option we considered was to let the upload task be done directly from the cl
 **Problems encountered**: Difficult, if not impossible to guaranteed atomicity in this entire upload operation because of constraint 2, which states that deletion of shortlinks are not allowed. If something goes wrong with step 2 or 3, constraint 2 makes it impossible to roll back the creation of the shortlink.
 
 ## Option 2: Server-side upload
+If the upload was done server-side, we can make use of the DB's transaction on an application level to ensure atomicity in our entire upload flow.
+1) Client sends shortlink and file to server.
+2) Server opens a DB transaction and a shortlink. This process reserves the shortlink because ACID guarantees no dirty-reads.
+3) Server uploads file to S3.
+4) Depending on the outcome of the upload operation, the server can either commit the transaction, or rollback (which will 'undo' the link creation).
+
