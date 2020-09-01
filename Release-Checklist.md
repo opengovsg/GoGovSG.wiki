@@ -35,7 +35,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed
 - [ ] It should show the new short url on the users’ links table when a new link is created
 - [ ] The new short url should be highlighted on the users' links table when a new link is created
-- [ ] It should close the create url modal on user page when a new link is created
+- [ ] On link creation success, the create url modal remains open and displays isSearchable toggle and add-description fields
 - [ ] It should prevent creation of short urls pointing to long urls hosted on blacklisted domains
 - [ ] It should show an success snackbar when a new url has been added
 - [ ] It should show an error below the file input when a file larger than 10MB is chosen
