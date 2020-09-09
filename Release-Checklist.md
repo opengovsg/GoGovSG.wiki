@@ -56,7 +56,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 *You may need to clear your cookies before testing this segment.*
 - [ ] Accessing a short link with a trailing slash should not result in a broken transition page.
 - [ ] Accessing a short link for the first time shows the transition page.
-- [ ] After 8 seconds, user is redirected from the transition page to the correct destination long url.
+- [ ] After 6 seconds, user is redirected from the transition page to the correct destination long url.
 - [ ] Visiting the same short link again does not show the transition page.
 
 ## Redirection
