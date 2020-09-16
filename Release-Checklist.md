@@ -98,7 +98,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 ## Sort & Filter
 - [ ] Clicking on the button at the end of the search input should open the sort and filter panel
 - [ ] Links should be sorted by their created time in descending order when enabling sort by `Date of creation` and clicking apply 
-- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of clicks` and clicking apply 
+- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply 
 - [ ] Inactive links should be filtered out by checking only `Active` and clicking apply
 - [ ] Active links should be filtered out by checking only `Inactive` and clicking apply
 - [ ] File links should be filtered out by checking only `Link` and clicking apply
