@@ -35,3 +35,11 @@ If the upload was done server-side, we can make use of the DB's transaction on a
 3) Server uploads file to S3.
 4) Depending on the outcome of the upload operation, the server can either commit the transaction, or rollback (which will 'undo' the link creation).
 
+**Benefits**: Atomicity can be guaranteed on the server via a database transaction.
+
+**Drawbacks**: More bandwidth and RAM used to send files to the server to be relayed to S3.
+
+## Decision
+The team decided on option 2 (server-side uploads) on the following grounds:
+1) Ensuring atomicity in the application of utmost importance—at no point should the state of the database and files be out-of-sync.
+2) File uploads are limited to 10MB, making the resource consumption much less of a problem.
