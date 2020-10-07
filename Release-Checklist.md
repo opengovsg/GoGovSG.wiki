@@ -25,6 +25,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 ## User page
 - [ ] IE11 banner appears on top when accessed via IE11 browser
 - [ ] User message banner appears on top when USER_MESSAGE env var is set
+- [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
 
 ## Sessions
 - [ ] Shows the homepage if user does not have an existing session
@@ -35,7 +36,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed
 - [ ] It should show the new short url on the users’ links table when a new link is created
 - [ ] The new short url should be highlighted on the users' links table when a new link is created
-- [ ] On link creation success, the create url modal remains open and displays isSearchable toggle and add-description fields
+- [ ] ~~On link creation success, the create url modal remains open and displays isSearchable toggle and add-description fields~~
 - [ ] It should prevent creation of short urls pointing to long urls hosted on blacklisted domains
 - [ ] It should show an success snackbar when a new url has been added
 - [ ] It should show an error below the file input when a file larger than 10MB is chosen
@@ -43,7 +44,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] It should prevent uploading when a malicious file is submitted
 - [ ] It should show the short url on users' link table when a new file link is created
 - [ ] The new short url should be highlighted on the users' links table when a new file link is created
-- [ ] When file link is created, the modal remains open and display isSearchable toggle and add-description fields
+- [ ] ~~When file link is created, the modal remains open and display isSearchable toggle and add-description fields~~
 - [ ] It should show an success snackbar when a new file link has been added
 
 ## URL Searching and Download
@@ -83,10 +84,10 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Toasters to disappear when user clicks on the X only
 - [ ] Toasters to disappear after 5sec
 - [ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)
-- [ ] It should not allow foreign characters in the description field
-- [ ] It should allow saving of description/contact as long as one of them is changed
-- [ ] It should allow saving of a blank description or contact
-- [ ] It should not allow contact emails which are not valid *.gov.sg emails
+- [ ] ~~It should not allow foreign characters in the description field~~
+- [ ] ~~It should allow saving of description/contact as long as one of them is changed~~
+- [ ] ~~It should allow saving of a blank description or contact~~
+- [ ] ~~It should not allow contact emails which are not valid *.gov.sg emails~~
 
 ## QR
 - [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
