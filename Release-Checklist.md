@@ -50,8 +50,8 @@ Before we roll out new features and/or fixes, we need to do some regression test
 ## URL Searching and Download
 - [ ] Searching on the user page search bar shows links that are relevant to the search term.
 - [ ] Clicking on the download button downloads all link currently shown in the links table as a `.csv` file.
-- [ ] Toggling the link to not be searchable would hide it from search
-- [ ] Toggling the link to be searchable would allow it to be searchable
+- [ ] ~~Toggling the link to not be searchable would hide it from search~~
+- [ ] ~~Toggling the link to be searchable would allow it to be searchable~~
 
 ## Transition page
 *You may need to clear your cookies before testing this segment.*
