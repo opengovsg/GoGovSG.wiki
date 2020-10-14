@@ -26,6 +26,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] IE11 banner appears on top when accessed via IE11 browser
 - [ ] User message banner appears on top when USER_MESSAGE env var is set
 - [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
+- [ ] Ellipses are shown for very long links
 
 ## Sessions
 - [ ] Shows the homepage if user does not have an existing session
