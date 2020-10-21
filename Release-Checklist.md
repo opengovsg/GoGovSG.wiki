@@ -110,11 +110,48 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Panel should be closed when apply is clicked
 - [ ] It should reset the table to page 1 when apply is clicked
 
-## Logging
+## Logging from GA event
 - [ ] UrlHistory table is populated in database
 - [ ] GA is updated with transition-page loaded event when transition-page is rendered.
 - [ ] GA is updated with transition-page proceeded event when proceed button on transition-page is clicked.
+- [ ] GA is updated with event (home page, entering home page) when enter landing page.
+- [ ] GA is updated with event (login page, email) when enter login page to fill email.
+- [ ] GA is updated with event (login page, otp, successful) when enter login page to fill otp and enter the correct otp.
+- [ ] GA is updated with event (login page, otp, unsuccessful) when enter login page to fill otp and enter the incorrect otp.
+- [ ] GA is updated with event (user page, main) when enter user page.
+- [ ] GA is updated with event (user page, open link creation modal) upon clicking on create link button.
+- [ ] GA is updated with event (modal page, click file tab) upon clicking on file tab in create link modal.
+- [ ] GA is updated with event (modal page, click url tab) upon clicking on url tab in create link modal or opening create link modal.
+- [ ] GA is updated with event (modal page, create link from url, successful) when successfully create link with url. 
+- [ ] GA is updated with event (modal page, create link from url, unsuccessful) when fail to create link with url e.g. enter bit.ly . 
+- [ ] GA is updated with event (modal page, create link from file, successful) when successfully create link with file. 
+- [ ] GA is updated with event (modal page, create link from file, unsuccessful) when fail to create link with file e.g. upload zip file . 
+- [ ] GA is updated with event (drawer page analytics data, device) when open/view device tab analytics in drawer. 
+- [ ] GA is updated with event (drawer page analytics data, clicks) when open/view clicks tab analytics in drawer.
+- [ ] GA is updated with event (drawer page analytics data, traffic) when open/view traffic tab analytics in drawer.
+- [ ] GA is updated with event (qr code generation, *image type*, successful) when successfully generate qr code in drawer.
+- [ ] GA is updated with event (qr code generation, *image type*, unsuccessful) when fail to generate qr code in drawer.
+- [ ] GA is updated with event (user page, download links button, successful) when successfully download links csv.
+- [ ] GA is updated with event (transfer link ownership, successful) when successfully transfer ownership.
+- [ ] GA is updated with event (transfer link ownership, unsuccessful) when fail to transfer ownership e.g. write own email.
+- [ ] GA is updated with event (search page, *queries*) when searching on gosearch.
 - [ ] Url statistics are updated when a link is clicked (`daily_stats`, `devices_stats`, `weekday_stats`).
+
+## Logging from GA PageView/Content
+- [ ] GA is updated with PageView (HOME PAGE) when enter home page.
+- [ ] GA is updated with PageView (EMAIL LOGIN PAGE) when enter login page to enter email.
+- [ ] GA is updated with PageView (OTP LOGIN PAGE) when enter login page to enter otp.
+- [ ] GA is updated with PageView (USER PAGE) when enter user page.
+- [ ] GA is updated with PageView (DEVICE PAGE) when enter open device analytics on drawer.
+- [ ] GA is updated with PageView (CLICK PAGE) when enter open clicks analytics on drawer.
+- [ ] GA is updated with PageView (TRAFFIC PAGE) when enter open traffic analytics on drawer.
+- [ ] GA is updated with PageView (CREATE LINK PAGE) when open create link modal.
+
+## Logging from Sentry IO
+- [ ] Sentry is updated with event (submit otp unsuccessful) when enter incorrect otp.
+- [ ] Sentry is updated with event (create link with url unsuccessful) when fail to create link with url e.g. enter bit.ly.
+- [ ] Sentry is updated with event (create link with file unsuccessful) when fail to create link with file e.g. update zip file.
+- [ ] Sentry is updated with event (transfer ownership unsuccessful) when fail to transfer link ownership e.g. write own email.
 
 ## Search
 - [ ] It should change the url in the address bar after the user stops typing in the search input box
