@@ -97,7 +97,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
 - [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
 
-## Sort & Filter
+## User page, Search page - Sort & Filter
 - [ ] Clicking on the button at the end of the search input should open the sort and filter panel
 - [ ] Links should be sorted by their created time in descending order when enabling sort by `Date of creation` and clicking apply 
 - [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply 
@@ -162,3 +162,25 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] It should show search results in order of popularity when popularity sort order is chosen
 - [ ] It should reset to page 1 after new search results are retrieved
 - [ ] It should change number of rows per page after it has been changed in the drop down menu
+
+## Directory - filter & sort panel
+- [ ] It should show default search by keyword, sort by recency, with all states, both url and file types
+- [ ] It should show search result by url when search by keyword
+- [ ] It should show search result by email when search by email
+- [ ] It should show search results in order of recency when recency sort order is chosen
+- [ ] It should show search results in order of popularity when popularity sort order is chosen
+- [ ] It should show search result by active when filter by active
+- [ ] It should show search result by inactive when filter by inactive
+- [ ] It should show search result by file when filter by file
+- [ ] It should show search result by url when filter by url
+- [ ] It should reset search result and reset filter when reset button is clicked
+
+## Directory - desktop view
+- [ ] It should redirect to the short url link when the row is clicked for active link
+- [ ] It should underline the user email when hovering on the email
+- [ ] It should copy the user's email when click on the email
+
+## Directory - mobile view
+- [ ] It should open the bottom mobile panel when row is clicked
+- [ ] It should redirect to the short url link when the redirect icon is clicked for active link in bottom mobile panel
+- [ ] It should copy the user email when user icon clicked in the bottom mobile panel
