@@ -165,15 +165,15 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] It should change number of rows per page after it has been changed in the drop down menu
 
 ## Directory - filter & sort panel
-- [ ] It should show default search by keyword, sort by recency, with all states, both url and file types
-- [ ] It should show search result by url when search by keyword
-- [ ] It should show search result by email when search by email
+- [ ] It should show default search results by keyword, sort by recency, with all states, both url and file types
+- [ ] It should show search results by url when search by keyword
+- [ ] It should show search results by email when search by email
 - [ ] It should show search results in order of recency when recency sort order is chosen
 - [ ] It should show search results in order of popularity when popularity sort order is chosen
-- [ ] It should show search result by active when filter by active
-- [ ] It should show search result by inactive when filter by inactive
-- [ ] It should show search result by file when filter by file
-- [ ] It should show search result by url when filter by url
+- [ ] It should show search results by active when filter by active
+- [ ] It should show search results by inactive when filter by inactive
+- [ ] It should show search results by file when filter by file
+- [ ] It should show search results by url when filter by url
 - [ ] It should reset search result and reset filter when reset button is clicked
 
 ## Directory - desktop view
