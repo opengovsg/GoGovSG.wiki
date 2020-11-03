@@ -135,6 +135,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] GA is updated with event (transfer link ownership, successful) when successfully transfer ownership.
 - [ ] GA is updated with event (transfer link ownership, unsuccessful) when fail to transfer ownership e.g. write own email.
 - [ ] GA is updated with event (search page, *queries*) when searching on gosearch.
+- [ ] GA is updated with event (directory page, *queries*) when searching on directory.
 - [ ] Url statistics are updated when a link is clicked (`daily_stats`, `devices_stats`, `weekday_stats`).
 
 ## Logging from GA PageView/Content
