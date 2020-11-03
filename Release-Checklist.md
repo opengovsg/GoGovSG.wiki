@@ -97,7 +97,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
 - [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
 
-## User page, Search page - Sort & Filter
+## User page - Sort & Filter
 - [ ] Clicking on the button at the end of the search input should open the sort and filter panel
 - [ ] Links should be sorted by their created time in descending order when enabling sort by `Date of creation` and clicking apply 
 - [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply 
