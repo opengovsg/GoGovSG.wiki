@@ -27,6 +27,8 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] User message banner appears on top when USER_MESSAGE env var is set
 - [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
 - [ ] Ellipses are shown for very long links
+- [ ] Banner follows scroll
+
 
 ## Sessions
 - [ ] Shows the homepage if user does not have an existing session
