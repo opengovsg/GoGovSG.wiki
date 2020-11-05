@@ -132,7 +132,6 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] GA is updated with event (drawer page analytics data, clicks) when open/view clicks tab analytics in drawer.
 - [ ] GA is updated with event (drawer page analytics data, traffic) when open/view traffic tab analytics in drawer.
 - [ ] GA is updated with event (qr code generation, *image type*, successful) when successfully generate qr code in drawer.
-- [ ] GA is updated with event (qr code generation, *image type*, unsuccessful) when fail to generate qr code in drawer.
 - [ ] GA is updated with event (user page, download links button, successful) when successfully download links csv.
 - [ ] GA is updated with event (transfer link ownership, successful) when successfully transfer ownership.
 - [ ] GA is updated with event (transfer link ownership, unsuccessful) when fail to transfer ownership e.g. write own email.
