@@ -146,7 +146,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] GA is updated with PageView (OTP LOGIN PAGE) when enter login page to enter otp.
 - [ ] GA is updated with PageView (USER PAGE) when enter user page.
 - [ ] GA is updated with PageView (DEVICE PAGE) when enter open device analytics on drawer.
-- [ ] GA is updated with PageView (CLICK PAGE) when enter open clicks analytics on drawer.
+- [ ] GA is updated with PageView (CLICKS PAGE) when enter open clicks analytics on drawer.
 - [ ] GA is updated with PageView (TRAFFIC PAGE) when enter open traffic analytics on drawer.
 - [ ] GA is updated with PageView (CREATE LINK PAGE) when open create link modal.
 
