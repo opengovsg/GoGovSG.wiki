@@ -167,6 +167,8 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] It should change number of rows per page after it has been changed in the drop down menu
 
 ## Directory - filter & sort panel
+- [ ] It should show search results after the user types in a search query
+- [ ] It should change the url in the table after the user stops typing in the search input box
 - [ ] It should show default search results by keyword, sort by recency, with all states, both url and file types
 - [ ] It should show search results by url when search by keyword
 - [ ] It should show search results by email when search by email
