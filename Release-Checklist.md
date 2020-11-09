@@ -169,6 +169,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 ## Directory - filter & sort panel
 - [ ] It should show search results after the user types in a search query
 - [ ] It should change the url in the address bar after the user stops typing in the search input box
+- [ ] It should reset search result when toggle between keyword and email filter
 - [ ] It should show default search results by keyword, sort by recency, with all states, both url and file types
 - [ ] It should show search results by url when search by keyword
 - [ ] It should show search results by email when search by email
