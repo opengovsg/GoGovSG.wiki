@@ -61,7 +61,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Accessing a short link with a trailing slash should not result in a broken transition page.
 - [ ] Accessing a short link for the first time shows the transition page.
 - [ ] After 6 seconds, user is redirected from the transition page to the correct destination long url.
-- [ ] After 2 sec, a skip button is displayed.
+- [ ] A skip button is displayed immediately.
 - [ ] Visiting the same short link again does not show the transition page.
 
 ## Redirection
