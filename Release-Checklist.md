@@ -157,14 +157,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Sentry is updated with event (transfer ownership unsuccessful) when fail to transfer link ownership e.g. write own email.
 
 ## Search
-- [ ] It should change the url in the address bar after the user stops typing in the search input box
-- [ ] It should show search results after the user types in a search query
-- [ ] It should redirect to long url when a result is clicked
-- [ ] It should show search results in order of relevance when relevance sort order is chosen
-- [ ] It should show search results in order of recency when recency sort order is chosen
-- [ ] It should show search results in order of popularity when popularity sort order is chosen
-- [ ] It should reset to page 1 after new search results are retrieved
-- [ ] It should change number of rows per page after it has been changed in the drop down menu
+- [ ] Search should be gone
 
 ## Directory - filter & sort panel
 - [ ] It should show search results after the user types in a search query
