@@ -29,7 +29,6 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Ellipses are shown for very long links
 - [ ] Banner follows scroll
 
-
 ## Sessions
 - [ ] Shows the homepage if user does not have an existing session
 - [ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)
@@ -67,7 +66,6 @@ Before we roll out new features and/or fixes, we need to do some regression test
 ## Redirection
 - [ ] It should redirect to the long url when short url is active
 - [ ] It should redirect to a 404 page when short url is inactive
-- [ ] On google analytics, a page view should be recorded for a successful redirection - Page Path: short url , Page Title: long url (Reports > Realtime > Content > Pageviews)
 
 ## Drawer, Editing and Toaster logic
 - [ ] Drawer should open with the correct long url and state when a short url row is clicked
@@ -114,6 +112,39 @@ Before we roll out new features and/or fixes, we need to do some regression test
 
 ## Logging from GA event
 - [ ] UrlHistory table is populated in database
+
+## Search
+- [ ] Search should be gone
+
+## Directory - filter & sort panel
+- [ ] It should show search results after the user types in a search query
+- [ ] It should change the url in the address bar after the user stops typing in the search input box
+- [ ] It should reset search result when toggle between keyword and email filter
+- [ ] It should show default search results by keyword, sort by recency, with all states, both url and file types
+- [ ] It should show search results by url when search by keyword
+- [ ] It should show search results by email when search by email
+- [ ] It should show search results in order of recency when recency sort order is chosen
+- [ ] It should show search results in order of popularity when popularity sort order is chosen
+- [ ] It should show search results by active when filter by active
+- [ ] It should show search results by inactive when filter by inactive
+- [ ] It should show search results by file when filter by file
+- [ ] It should show search results by url when filter by url
+- [ ] It should reset search result and reset filter when reset button is clicked
+
+## Directory - desktop view
+- [ ] It should redirect to the short url link when the row is clicked for active link
+- [ ] It should underline the user email when hovering on the email
+- [ ] It should copy the user's email when click on the email
+
+## Directory - mobile view
+- [ ] It should open the bottom mobile panel when row is clicked
+- [ ] It should redirect to the short url link when the redirect icon is clicked for active link in bottom mobile panel
+- [ ] It should copy the user email when user icon clicked in the bottom mobile panel
+
+# Checks that shouldn't block release even if failed
+
+## General GA events
+- [ ] On google analytics, a page view should be recorded for a successful redirection - Page Path: short url , Page Title: long url (Reports > Realtime > Content > Pageviews)
 - [ ] GA is updated with transition-page loaded event when transition-page is rendered.
 - [ ] GA is updated with transition-page proceeded event when proceed button on transition-page is clicked.
 - [ ] GA is updated with event (home page, entering home page) when enter landing page.
@@ -155,31 +186,3 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Sentry is updated with event (create link with url unsuccessful) when fail to create link with url e.g. enter bit.ly.
 - [ ] Sentry is updated with event (create link with file unsuccessful) when fail to create link with file e.g. update zip file.
 - [ ] Sentry is updated with event (transfer ownership unsuccessful) when fail to transfer link ownership e.g. write own email.
-
-## Search
-- [ ] Search should be gone
-
-## Directory - filter & sort panel
-- [ ] It should show search results after the user types in a search query
-- [ ] It should change the url in the address bar after the user stops typing in the search input box
-- [ ] It should reset search result when toggle between keyword and email filter
-- [ ] It should show default search results by keyword, sort by recency, with all states, both url and file types
-- [ ] It should show search results by url when search by keyword
-- [ ] It should show search results by email when search by email
-- [ ] It should show search results in order of recency when recency sort order is chosen
-- [ ] It should show search results in order of popularity when popularity sort order is chosen
-- [ ] It should show search results by active when filter by active
-- [ ] It should show search results by inactive when filter by inactive
-- [ ] It should show search results by file when filter by file
-- [ ] It should show search results by url when filter by url
-- [ ] It should reset search result and reset filter when reset button is clicked
-
-## Directory - desktop view
-- [ ] It should redirect to the short url link when the row is clicked for active link
-- [ ] It should underline the user email when hovering on the email
-- [ ] It should copy the user's email when click on the email
-
-## Directory - mobile view
-- [ ] It should open the bottom mobile panel when row is clicked
-- [ ] It should redirect to the short url link when the redirect icon is clicked for active link in bottom mobile panel
-- [ ] It should copy the user email when user icon clicked in the bottom mobile panel
