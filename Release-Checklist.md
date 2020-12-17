@@ -14,13 +14,13 @@ Before we roll out new features and/or fixes, we need to do some regression test
 
 ## Login page
 - [ ] OTP email should contain requestor's IP address
-- [ ] It should respond with invalid email when email does not end with .gov.sg
-- [ ] It should not allow submission when email is invalid
-- [ ] Invalid OTP should not log the user in
-- [ ] Valid OTP should log the user in
 - [ ] Resend OTP should send a new OTP to user, and invalidate previous OTP
-- [ ] After trying to enter wrong OTP 3 times, it should respond with OTP not found/expired (a new OTP must be requested)
-- [ ] Visiting /user should redirect to login page when not logged in
+- ~~[ ] It should respond with invalid email when email does not end with .gov.sg~~
+- ~~[ ] It should not allow submission when email is invalid~~
+- ~~[ ] Invalid OTP should not log the user in~~
+- ~~[ ] Valid OTP should log the user in~~
+- ~~[ ] After trying to enter wrong OTP 3 times, it should respond with OTP not found/expired (a new OTP must be requested)~~
+- ~~[ ] Visiting /user should redirect to login page when not logged in~~
 
 ## User page
 - [ ] IE11 banner appears on top when accessed via IE11 browser
@@ -30,65 +30,65 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Banner follows scroll
 
 ## Sessions
-- [ ] Shows the homepage if user does not have an existing session
-- [ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)
+- ~~[ ] Shows the homepage if user does not have an existing session~~
+- ~~[ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)~~
 
 ## URL creation
-- [ ] The create url modal opens when the "Create link" button is clicked.
-- [ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed
-- [ ] It should show the new short url on the users’ links table when a new link is created
-- [ ] The new short url should be highlighted on the users' links table when a new link is created
-- [ ] ~~On link creation success, the create url modal remains open and displays isSearchable toggle and add-description fields~~
-- [ ] It should prevent creation of short urls pointing to long urls hosted on blacklisted domains
-- [ ] It should show an success snackbar when a new url has been added
-- [ ] It should show an error below the file input when a file larger than 10MB is chosen
-- [ ] It should disable the submit button when a file larger than 10MB is chosen
 - [ ] It should prevent uploading when a malicious file is submitted
-- [ ] It should show the short url on users' link table when a new file link is created
-- [ ] The new short url should be highlighted on the users' links table when a new file link is created
-- [ ] ~~When file link is created, the modal remains open and display isSearchable toggle and add-description fields~~
-- [ ] It should show an success snackbar when a new file link has been added
+- ~~[ ] The create url modal opens when the "Create link" button is clicked.~~
+- ~~[ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed~~
+- ~~[ ] It should show the new short url on the users’ links table when a new link is created~~
+- ~~[ ] The new short url should be highlighted on the users' links table when a new link is created~~
+- ~~[ ] It should prevent creation of short urls pointing to long urls hosted on blacklisted domains~~
+- ~~[ ] It should show an success snackbar when a new url has been added~~
+- ~~[ ] It should show an error below the file input when a file larger than 10MB is chosen~~
+- ~~[ ] It should disable the submit button when a file larger than 10MB is chosen~~
+- ~~[ ] It should show the short url on users' link table when a new file link is created~~
+- ~~[ ] The new short url should be highlighted on the users' links table when a new file link is created~~
+- ~~[ ] It should show an success snackbar when a new file link has been added~~
+- ~~[ ] On link creation success, the create url modal remains open and displays isSearchable toggle and add-description fields~~
+- ~~[ ] When file link is created, the modal remains open and display isSearchable toggle and add-description fields~~
 
 ## URL Searching and Download
-- [ ] Searching on the user page search bar shows links that are relevant to the search term.
 - [ ] Clicking on the download button downloads all link currently shown in the links table as a `.csv` file.
-- [ ] ~~Toggling the link to not be searchable would hide it from search~~
-- [ ] ~~Toggling the link to be searchable would allow it to be searchable~~
+- ~~[ ] Searching on the user page search bar shows links that are relevant to the search term.~~
+- ~~[ ] Toggling the link to not be searchable would hide it from search~~
+- ~~[ ] Toggling the link to be searchable would allow it to be searchable~~
 
 ## Transition page
 *You may need to clear your cookies before testing this segment.*
-- [ ] Accessing a short link with a trailing slash should not result in a broken transition page.
-- [ ] Accessing a short link for the first time shows the transition page.
-- [ ] After 6 seconds, user is redirected from the transition page to the correct destination long url.
-- [ ] A skip button is displayed immediately.
-- [ ] Visiting the same short link again does not show the transition page.
+- ~~[ ] Accessing a short link with a trailing slash should not result in a broken transition page.~~
+- ~~[ ] Accessing a short link for the first time shows the transition page.~~
+- ~~[ ] After 6 seconds, user is redirected from the transition page to the correct destination long url.~~
+- ~~[ ] A skip button is displayed immediately.~~
+- ~~[ ] Visiting the same short link again does not show the transition page.~~
 
 ## Redirection
 - [ ] It should redirect to the long url when short url is active
 - [ ] It should redirect to a 404 page when short url is inactive
 
 ## Drawer, Editing and Toaster logic
-- [ ] Drawer should open with the correct long url and state when a short url row is clicked
-- [ ] Drawer can be closed on clickaway or when the close button is clicked.
-- [ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)
-- [ ] It should redirect to the amended url immediately when the long url is changed (any caching for that short url is cleared)
 - [ ] It should redirect to the amended file immediately when the file is replaced (any caching for that short url is cleared)
-- [ ] It should show an error and not amend the file when a file of size >10mb is selected on replace file
-- [ ] It should show a success snackbar when long url is changed
-- [ ] It should show a success snackbar when link is transferred to another user.
-- [ ] Url is updated/saved when user enters a new url, then clicks "save"
-- [ ] Url is reverts to original when user enters a new url, then re-opens the drawer without clicking "save"
-- [ ] Error validation (red underline + helperText) appears when value in edit long url textfield is invalid
-- [ ] "Save" button is disabled (grey and unclickable) when value in edit long url textfield is invalid
-- [ ] Unsuccessful link transfers do not close the drawer.
-- [ ] Successful link transfers closes the drawer.
-- [ ] Toasters to disappear when user clicks on the X only
-- [ ] Toasters to disappear after 5sec
-- [ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)
-- [ ] ~~It should not allow foreign characters in the description field~~
-- [ ] ~~It should allow saving of description/contact as long as one of them is changed~~
-- [ ] ~~It should allow saving of a blank description or contact~~
-- [ ] ~~It should not allow contact emails which are not valid *.gov.sg emails~~
+- ~~[ ] Drawer should open with the correct long url and state when a short url row is clicked~~
+- ~~[ ] Drawer can be closed on clickaway or when the close button is clicked.~~
+- ~~[ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)~~
+- ~~[ ] It should redirect to the amended url immediately when the long url is changed (any caching for that short url is cleared)~~
+- ~~[ ] It should show an error and not amend the file when a file of size >10mb is selected on replace file~~
+- ~~[ ] It should show a success snackbar when long url is changed~~
+- ~~[ ] It should show a success snackbar when link is transferred to another user.~~
+- ~~[ ] Url is updated/saved when user enters a new url, then clicks "save"~~
+- ~~[ ] Url is reverts to original when user enters a new url, then re-opens the drawer without clicking "save"~~
+- ~~[ ] Error validation (red underline + helperText) appears when value in edit long url textfield is invalid~~
+- ~~[ ] "Save" button is disabled (grey and unclickable) when value in edit long url textfield is invalid~~
+- ~~[ ] Unsuccessful link transfers do not close the drawer.~~
+- ~~[ ] Successful link transfers closes the drawer.~~
+- ~~[ ] Toasters to disappear when user clicks on the X only~~
+- ~~[ ] Toasters to disappear after 5sec~~
+- ~~[ ] Toasters to not disappear on clickaway (i.e. to prevent premature closure when user clickaway to save url)~~
+- ~~[ ] It should not allow foreign characters in the description field~~
+- ~~[ ] It should allow saving of description/contact as long as one of them is changed~~
+- ~~[ ] It should allow saving of a blank description or contact~~
+- ~~[ ] It should not allow contact emails which are not valid *.gov.sg emails~~
 
 ## QR
 - [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
@@ -98,23 +98,20 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
 
 ## User page - Sort & Filter
-- [ ] Clicking on the button at the end of the search input should open the sort and filter panel
-- [ ] Links should be sorted by their created time in descending order when enabling sort by `Date of creation` and clicking apply 
-- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply 
-- [ ] Inactive links should be filtered out by checking only `Active` and clicking apply
-- [ ] Active links should be filtered out by checking only `Inactive` and clicking apply
-- [ ] File links should be filtered out by checking only `Link` and clicking apply
-- [ ] Non-file links should be filtered out by checking only `File` and clicking apply
-- [ ] Panel should be closed when clicking outside of it
-- [ ] Panel should be closed and links sorted by created time with no filtering after clicking on reset. All links and files should be visible.
-- [ ] Panel should be closed when apply is clicked
-- [ ] It should reset the table to page 1 when apply is clicked
+- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply
+- ~~[ ] Clicking on the button at the end of the search input should open the sort and filter panel~~
+- ~~[ ] Links should be sorted by their created time in descending order when enabling sort by `Date of creation` and clicking apply~~ 
+- ~~[ ] Inactive links should be filtered out by checking only `Active` and clicking apply~~
+- ~~[ ] Active links should be filtered out by checking only `Inactive` and clicking apply~~
+- ~~[ ] File links should be filtered out by checking only `Link` and clicking apply~~
+- ~~[ ] Non-file links should be filtered out by checking only `File` and clicking apply~~
+- ~~[ ] Panel should be closed when clicking outside of it~~
+- ~~[ ] Panel should be closed and links sorted by created time with no filtering after clicking on reset. All links and files should be visible.~~
+- ~~[ ] Panel should be closed when apply is clicked~~
+- ~~[ ] It should reset the table to page 1 when apply is clicked~~
 
 ## Logging from GA event
 - [ ] UrlHistory table is populated in database
-
-## Search
-- [ ] Search should be gone
 
 ## Directory - filter & sort panel
 - [ ] It should show search results after the user types in a search query
@@ -166,9 +163,10 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] GA is updated with event (user page, download links button, successful) when successfully download links csv.
 - [ ] GA is updated with event (transfer link ownership, successful) when successfully transfer ownership.
 - [ ] GA is updated with event (transfer link ownership, unsuccessful) when fail to transfer ownership e.g. write own email.
-- [ ] GA is updated with event (search page, *queries*) when searching on gosearch.
-- [ ] GA is updated with event (directory page, *queries*) when searching on directory.
 - [ ] GA is updated with event (announcement page, *announcement title*) when click on announcement button.
+- [ ] GA is updated with event (directory page, *queries*, successful, *result count*) when searching on directory.
+- [ ] GA is updated with event (directory result, *queries*, open tab, *result rank*) when clicking on result.
+- [ ] GA is updated with event (directory result, *queries*, copy email, *result rank*) when copying email.
 - [ ] Url statistics are updated when a link is clicked (`daily_stats`, `devices_stats`, `weekday_stats`).
 
 ## Logging from GA PageView/Content
@@ -186,3 +184,5 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] Sentry is updated with event (create link with url unsuccessful) when fail to create link with url e.g. enter bit.ly.
 - [ ] Sentry is updated with event (create link with file unsuccessful) when fail to create link with file e.g. update zip file.
 - [ ] Sentry is updated with event (transfer ownership unsuccessful) when fail to transfer link ownership e.g. write own email.
+
+***
