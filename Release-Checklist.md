@@ -1,5 +1,7 @@
 Before we roll out new features and/or fixes, we need to do some regression testing to make sure the core functionality of our app is still working as intended. This page provides a template list of tests that needs to be conducted before the release.
 
+The checks that are strike-through are either covered by end to end tests or unused.
+
 *Hint: Copy this template to your release pull request.*
 
 **Before going through the tests, please clear your cookies**
@@ -141,7 +143,6 @@ Before we roll out new features and/or fixes, we need to do some regression test
 # Checks that shouldn't block release even if failed
 
 ## General GA events
-- [ ] On google analytics, a page view should be recorded for a successful redirection - Page Path: short url , Page Title: long url (Reports > Realtime > Content > Pageviews)
 - [ ] GA is updated with transition-page loaded event when transition-page is rendered.
 - [ ] GA is updated with transition-page proceeded event when proceed button on transition-page is clicked.
 - [ ] GA is updated with event (home page, entering home page) when enter landing page.
@@ -178,6 +179,7 @@ Before we roll out new features and/or fixes, we need to do some regression test
 - [ ] GA is updated with PageView (CLICKS PAGE) when enter open clicks analytics on drawer.
 - [ ] GA is updated with PageView (TRAFFIC PAGE) when enter open traffic analytics on drawer.
 - [ ] GA is updated with PageView (CREATE LINK PAGE) when open create link modal.
+- [ ] On google analytics, a page view should be recorded for a successful redirection - Page Path: short url , Page Title: long url (Reports > Realtime > Content > Pageviews)
 
 ## Logging from Sentry IO
 - [ ] Sentry is updated with event (submit otp unsuccessful) when enter incorrect otp.
