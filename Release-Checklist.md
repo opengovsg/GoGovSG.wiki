@@ -112,7 +112,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] Panel should be closed when apply is clicked~~
 - ~~[ ] It should reset the table to page 1 when apply is clicked~~
 
-## Logging from GA event
+## Sequelize hooks
 - [ ] UrlHistory table is populated in database
 
 ## Directory - filter & sort panel
