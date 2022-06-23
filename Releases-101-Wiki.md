@@ -32,7 +32,7 @@ GoGov adopts the Git flow branching strategy. If you're unfamiliar with this bra
 **11am of release day or earlier [Final review on staging]**
 * Pull the latest `develop` branch on your local machine by running the following command on your terminal `git checkout develop && git pull origin develop`.
 * Verify that all the commits going into release are in the `develop` branch by running `git log` and reviewing the commit history.
-* Push existing `develop` branch code to staging by running the following command on your terminal: `git push origin +<branch_name>:edge [-f]`. The reason why we do this is because our GitHub Actions deploys changes to the AWS staging environment from our `edge` branch.
+* Push existing `develop` branch code to staging by running the following command on your terminal: `git push origin <branch_name>:edge [-f]`. The reason why we do this is because our GitHub Actions deploys changes to the AWS staging environment from our `edge` branch.
 * Request for PM and designer input. If there are small change requests from PM and designers, make the changes in the `develop` branch, and prepare them for release. If there are significant changes such that you might delay the release, make a judgement call - perhaps we could delay the release of this specific feature/commit.
 * Ensure that fixes and reviews are merged into the `develop` branch by 3pm at the latest.
 
