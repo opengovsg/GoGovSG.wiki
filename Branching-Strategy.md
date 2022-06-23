@@ -12,7 +12,7 @@ During release, the `release-<version_number>` branch is merged into `release`, 
 
 Only once it's proven stable, the `release-<version_number>` branch is merged into `master` so that `master` always reflects a production-ready state.
 
-The diagram below shows a Gitflow setup similar to the one described above. `(TODO: update with more accurate diagram)`
+The diagram below shows a Gitflow setup similar to the one described above.
 
 <img width="663" alt="Screenshot 2022-06-23 at 15 53 32" src="https://user-images.githubusercontent.com/39231249/175316170-d87c6e85-4111-4b3a-a58a-6ac1f627f003.png">
 
