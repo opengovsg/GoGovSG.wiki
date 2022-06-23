@@ -46,4 +46,7 @@ The `edge` branch deploys to our `staging` environment, not `staging`. We someti
 
 As mentioned above, `master` always reflects a production-ready state, so we do not put our releases into master until they have proven stable. 
 
+## Credits/ More resources
+- https://nvie.com/posts/a-successful-git-branching-model/
+- https://forcegraells.com/2017/10/11/adopcion-gitflow-salesforce/
 
