@@ -16,9 +16,6 @@ The diagram below shows a Gitflow setup similar to the one described above.
 
 <img width="663" alt="Screenshot 2022-06-23 at 15 53 32" src="https://user-images.githubusercontent.com/39231249/175316170-d87c6e85-4111-4b3a-a58a-6ac1f627f003.png">
 
-
-Using a dedicated branch to prepare releases makes it possible for one developer to polish the current release while another developer continues working on features for the next release. 
-
 ### CI/ CD environment
 We use GitHub Actions to manage our CI/ CD. [Link to our GitHub Actions workflow](https://github.com/opengovsg/GoGovSG/blob/develop/.github/workflows/ci.yml).
 
@@ -45,6 +42,11 @@ The `edge` branch deploys to our `staging` environment, not `staging`. We someti
 **Why do we have a `master` branch if we don't use it for deployment?**
 
 As mentioned above, `master` always reflects a production-ready state, so we do not put our releases into master until they have proven stable. 
+
+**Why Gitflow?**
+
+Using a dedicated branch to prepare releases makes it possible for one developer to polish the current release while another developer continues working on features for the next release. 
+
 
 ## Credits/ More resources
 - https://nvie.com/posts/a-successful-git-branching-model/
