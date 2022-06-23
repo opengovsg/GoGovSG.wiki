@@ -19,7 +19,7 @@ The diagram below shows a Gitflow setup similar to the one described above. `(TO
 Using a dedicated branch to prepare releases makes it possible for one developer to polish the current release while another developer continues working on features for the next release. 
 
 ### CI/ CD environment
-We use GitHub Actions to manage our CI/ CD. Link to our [GitHub Actions workflow](https://github.com/opengovsg/GoGovSG/blob/develop/.github/workflows/ci.yml).
+We use GitHub Actions to manage our CI/ CD. [Link to our GitHub Actions workflow](https://github.com/opengovsg/GoGovSG/blob/develop/.github/workflows/ci.yml).
 
 ### Automated tests
 Both unit and end-to-end tests currently run on every pull request within the virtual environment.  
