@@ -1,9 +1,9 @@
-## What are branching strategies?
+# What are branching strategies?
 Branching strategy is a methodology for a team to version control their application development lifecycle. Version control systems (Git in our case) are used alongside automated testing, code reviewing, vulnerability detection, and other CI/CD tools to help a team roll out features quickly and safely.
 
-## GoGov's approach
+# GoGov's approach
 
-### Branching
+## Branching
 GoGov currently uses Gitflow as a branching strategy.
 
 On a weekly basis (during maintenance, this interval can be longer), we fork a `release-x.xx` branch off of `develop`, where `x.xx` is the new version number of the application. Creating the branch starts the next release cycle, so no new features can be added after this point. Only bug fixes, documentation generation, and other release-oriented tasks go in this branch. At the same time, we also push the `develop` branch to the `edge` branch to build and push to our staging environment for tests.
@@ -13,27 +13,27 @@ During release, the `release-<version_number>` branch is merged into `release`, 
 Only once it's proven stable, the `release-<version_number>` branch is merged into `master` so that `master` always reflects a production-ready state.
 
 The diagram below shows a Gitflow setup similar to the one described above. `(TODO: update with more accurate diagram)`
-<img width="663" alt="Screenshot 2022-06-23 at 15 53 32" src="https://user-images.githubusercontent.com/39231249/175316170-d87c6e85-4111-4b3a-a58a-6ac1f627f003.png">
 
+<img width="663" alt="Screenshot 2022-06-23 at 15 53 32" src="https://user-images.githubusercontent.com/39231249/175316170-d87c6e85-4111-4b3a-a58a-6ac1f627f003.png">
 
 Using a dedicated branch to prepare releases makes it possible for one developer to polish the current release while another developer continues working on features for the next release. 
 
-### CI/ CD
+## CI/ CD
 We use GitHub Actions to manage our CI/ CD.
 
-#### Automated tests
+### Automated tests
 Both unit and end-to-end tests currently run on every pull request within the virtual environment.  
 
-#### Vulnerability detection tool (Dependabot, Snyk, CodeQL)
+### Vulnerability detection tool (Dependabot, Snyk, CodeQL)
 We have vulnerability detection tools, Dependabot, Synk,and CodeQL running on our repository. CodeQL runs on every pull request to analyse the repository to verify that no vulnerable code is introduced, whereas both Dependabot and Synk focus on finding vulnerabilities in the external dependencies used by the repository.
 
-#### Code reviewing
+### Code reviewing
 The `develop`, `release`, and `master` branches are all protected branches. PRs made to these branches require at least one approval (as well as all the tests to pass) before merge.
 
-#### Manual tests
+### Manual tests
 The `edge` branch is unprotected, and any pushes to `edge` will automatically build and deploy the application to our staging environment. If a developer wants to test out a new feature/ infrastructure/ migration or share any changes with designers/PM, they should test their changes out on staging environment by pushing to the `edge` branch.
 
-#### Deployment
+### Deployment
 The `edge` and `release` branches are configured to deploy automatically to our staging and production environments respectively.
 
 ## FAQ
