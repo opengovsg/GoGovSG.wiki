@@ -48,7 +48,7 @@ As mentioned above, `master` always reflects a production-ready state, so we do 
 Using a dedicated branch to prepare releases makes it possible for one developer to polish the current release while another developer continues working on features for the next release. 
 
 
-## Credits/ More resources
+## More resources
 - https://nvie.com/posts/a-successful-git-branching-model/
 - https://forcegraells.com/2017/10/11/adopcion-gitflow-salesforce/
 
