@@ -1,4 +1,4 @@
-### What are branching strategies?
+## What are branching strategies?
 Branching strategy is a methodology for a team to version control their application development lifecycle. Version control systems (Git in our case) are used alongside automated testing, code reviewing, vulnerability detection, and other CI/CD tools to help a team roll out features quickly and safely.
 
 # GoGov's approach
