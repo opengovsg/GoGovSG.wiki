@@ -28,7 +28,6 @@ GoGov adopts the Git flow branching strategy. If you're unfamiliar with this bra
 
 **1 day before release**
 * Get PRs reviewed and merge them into `develop`
-* (Optional) Familiarise yourself with the [branching strategy]()
 
 **11am of release day or earlier [Final review on staging]**
 * Pull the latest `develop` branch on your local machine by running the following command on your terminal `git checkout develop && git pull origin develop`.
