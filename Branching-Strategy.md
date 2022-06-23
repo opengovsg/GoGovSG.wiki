@@ -16,6 +16,7 @@ The diagram below shows a Gitflow setup similar to the one described above.
 
 <img width="663" alt="Screenshot 2022-06-23 at 15 53 32" src="https://user-images.githubusercontent.com/39231249/175316170-d87c6e85-4111-4b3a-a58a-6ac1f627f003.png">
 
+
 Using a dedicated branch to prepare releases makes it possible for one developer to polish the current release while another developer continues working on features for the next release. 
 
 ### CI/ CD environment
