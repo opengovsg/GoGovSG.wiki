@@ -1,9 +1,9 @@
 ## What are branching strategies?
 Branching strategy is a methodology for a team to version control their application development lifecycle. Version control systems (Git in our case) are used alongside automated testing, code reviewing, vulnerability detection, and other CI/CD tools to help a team roll out features quickly and safely.
 
-# GoGov's approach
+## GoGov's approach
 
-## Branching
+### Branching
 GoGov currently uses Gitflow as a branching strategy.
 
 On a weekly basis (during maintenance, this interval can be longer), we fork a `release-x.xx` branch off of `develop`, where `x.xx` is the new version number of the application. Creating the branch starts the next release cycle, so no new features can be added after this point. Only bug fixes, documentation generation, and other release-oriented tasks go in this branch. At the same time, we also push the `develop` branch to the `edge` branch to build and push to our staging environment for tests.
@@ -18,13 +18,13 @@ The diagram below shows a Gitflow setup similar to the one described above. `(TO
 
 Using a dedicated branch to prepare releases makes it possible for one developer to polish the current release while another developer continues working on features for the next release. 
 
-## CI/ CD
+### CI/ CD environment
 We use GitHub Actions to manage our CI/ CD.
 
 ### Automated tests
 Both unit and end-to-end tests currently run on every pull request within the virtual environment.  
 
-### Vulnerability detection tool (Dependabot, Snyk, CodeQL)
+### Vulnerability detection tools (Dependabot, Snyk, CodeQL)
 We have vulnerability detection tools, Dependabot, Synk,and CodeQL running on our repository. CodeQL runs on every pull request to analyse the repository to verify that no vulnerable code is introduced, whereas both Dependabot and Synk focus on finding vulnerabilities in the external dependencies used by the repository.
 
 ### Code reviewing
