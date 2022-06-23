@@ -37,10 +37,10 @@ The `edge` branch is unprotected, and any pushes to `edge` will automatically bu
 The `edge` and `release` branches are configured to deploy automatically to our staging and production environments respectively.
 
 ## FAQ
-#### I pushed my changes to `staging` but nothing is built on the staging environment. Why is this?
+**I pushed my changes to `staging` but nothing is built on the staging environment. Why is this?**
 The `edge` branch deploys to our `staging` environment, not `staging`. We sometimes regret this choice of terminology too.
 
-#### Why do we have a `master` branch if we don't use it for deployment?
+**Why do we have a `master` branch if we don't use it for deployment?**
 As mentioned above, `master` always reflects a production-ready state, so we do not put our releases into master until they have proven stable. 
 
 
