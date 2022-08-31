@@ -34,7 +34,7 @@ GoGov adopts the Git flow branching strategy. If you're unfamiliar with this bra
 * Request for PM and designer input. If there are small change requests from PM and designers, make the changes in the `develop` branch, and prepare them for release. If there are significant changes such that you might delay the release, make a judgement call - perhaps we could delay the release of this specific feature/commit.
 
 #### 11am of release day or earlier 
-* Ensure that fixes and reviews are merged into the `develop` branch by 3pm at the latest.
+* Ensure that fixes and reviews are merged into the `develop` branch by 11am at the latest.
 
 #### 3pm of release day [Prep to release]
 - First, figure out if your release is going to be a patch, minor, or major one. Refer to https://semver.org/ for details.
