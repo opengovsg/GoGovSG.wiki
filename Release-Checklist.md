@@ -25,7 +25,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] Visiting /user should redirect to login page when not logged in~~
 
 ## User page
-- [ ] IE11 banner appears on top when accessed via IE11 browser
+- [ ] ~IE11 banner appears on top when accessed via IE11 browser~
 - [ ] User message banner appears on top when USER_MESSAGE env var is set
 - [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
 - [ ] Ellipses are shown for very long links
