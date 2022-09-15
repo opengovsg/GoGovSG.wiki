@@ -40,7 +40,6 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## QR
 - [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
 - [ ] Downloaded SVG QR code should work
-- [ ] PNG and SVG QR codes can be downloaded on IE11
 - [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
 - [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
 
@@ -146,6 +145,9 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~[ ] It should show search results by file when filter by file~
 - ~[ ] It should show search results by url when filter by url~
 - ~[ ] It should reset search result and reset filter when reset button is clicked~
+
+## QR
+- ~[ ] PNG and SVG QR codes can be downloaded on IE11~
 
 ## Directory - desktop view
 - ~[ ] It should underline the user email when hovering on the email~
