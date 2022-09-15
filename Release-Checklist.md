@@ -25,7 +25,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 - [ ] Banner follows scroll
 
 ## URL creation
-- [ ] It should prevent uploading when a malicious file is submitted
+- [ ] It should prevent uploading when a [malicious file](https://www.webroot.com/blog/2018/09/05/eicar-common-false-positive-world/) is submitted
 
 ## URL Searching and Download
 - [ ] Clicking on the download button downloads all links currently shown in the links table as a `.csv` file.
