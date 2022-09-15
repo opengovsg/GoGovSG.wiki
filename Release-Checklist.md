@@ -17,6 +17,48 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## Login page
 - [ ] OTP email should contain requestor's IP address
 - [ ] Resend OTP should send a new OTP to user, and invalidate previous OTP
+
+## User page
+- [ ] User message banner appears on top when USER_MESSAGE env var is set
+- [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
+- [ ] Ellipses are shown for very long links
+- [ ] Banner follows scroll
+
+## URL creation
+- [ ] It should prevent uploading when a malicious file is submitted
+
+## URL Searching and Download
+- [ ] Clicking on the download button downloads all links currently shown in the links table as a `.csv` file.
+
+## Redirection
+- [ ] It should redirect to the long url when short url is active
+- [ ] It should redirect to a 404 page when short url is inactive
+
+## Drawer, Editing and Toaster logic
+- [ ] It should redirect to the amended file immediately when the file is replaced (any caching for that short url is cleared)
+
+## QR
+- [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
+- [ ] Downloaded SVG QR code should work
+- [ ] PNG and SVG QR codes can be downloaded on IE11
+- [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
+- [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
+
+## User page - Sort & Filter
+- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply
+
+## Sequelize hooks
+- [ ] UrlHistory table is populated in database
+
+## Directory - desktop view
+- [ ] It should redirect to the short url link when the row is clicked for active link
+
+## Directory - mobile view
+- [ ] It should redirect to the short url link when the redirect icon is clicked for active link in bottom mobile panel
+
+# Deprecated tests (tests that have been automated or are no longer relevant)
+
+## Login page
 - ~~[ ] It should respond with invalid email when email does not end with .gov.sg~~
 - ~~[ ] It should not allow submission when email is invalid~~
 - ~~[ ] Invalid OTP should not log the user in~~
@@ -24,19 +66,11 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] After trying to enter wrong OTP 3 times, it should respond with OTP not found/expired (a new OTP must be requested)~~
 - ~~[ ] Visiting /user should redirect to login page when not logged in~~
 
-## User page
-- [ ] ~IE11 banner appears on top when accessed via IE11 browser~
-- [ ] User message banner appears on top when USER_MESSAGE env var is set
-- [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
-- [ ] Ellipses are shown for very long links
-- [ ] Banner follows scroll
-
 ## Sessions
 - ~~[ ] Shows the homepage if user does not have an existing session~~
 - ~~[ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)~~
 
 ## URL creation
-- [ ] It should prevent uploading when a malicious file is submitted
 - ~~[ ] The create url modal opens when the "Create link" button is clicked.~~
 - ~~[ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed~~
 - ~~[ ] It should show the new short url on the users’ links table when a new link is created~~
@@ -52,7 +86,6 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] When file link is created, the modal remains open and display isSearchable toggle and add-description fields~~
 
 ## URL Searching and Download
-- [ ] Clicking on the download button downloads all link currently shown in the links table as a `.csv` file.
 - ~~[ ] Searching on the user page search bar shows links that are relevant to the search term.~~
 - ~~[ ] Toggling the link to not be searchable would hide it from search~~
 - ~~[ ] Toggling the link to be searchable would allow it to be searchable~~
@@ -65,12 +98,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] A skip button is displayed immediately.~~
 - ~~[ ] Visiting the same short link again does not show the transition page.~~
 
-## Redirection
-- [ ] It should redirect to the long url when short url is active
-- [ ] It should redirect to a 404 page when short url is inactive
-
 ## Drawer, Editing and Toaster logic
-- [ ] It should redirect to the amended file immediately when the file is replaced (any caching for that short url is cleared)
 - ~~[ ] Drawer should open with the correct long url and state when a short url row is clicked~~
 - ~~[ ] Drawer can be closed on clickaway or when the close button is clicked.~~
 - ~~[ ] It should set short url active or inactive immediately when the toggle is switched (any caching for that short url is cleared)~~
@@ -92,15 +120,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] It should allow saving of a blank description or contact~~
 - ~~[ ] It should not allow contact emails which are not valid *.gov.sg emails~~
 
-## QR
-- [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
-- [ ] Downloaded SVG QR code should work
-- [ ] PNG and SVG QR codes can be downloaded on IE11
-- [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
-- [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
-
 ## User page - Sort & Filter
-- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply
 - ~~[ ] Clicking on the button at the end of the search input should open the sort and filter panel~~
 - ~~[ ] Links should be sorted by their created time in descending order when enabling sort by `Date of creation` and clicking apply~~ 
 - ~~[ ] Inactive links should be filtered out by checking only `Active` and clicking apply~~
@@ -111,9 +131,6 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] Panel should be closed and links sorted by created time with no filtering after clicking on reset. All links and files should be visible.~~
 - ~~[ ] Panel should be closed when apply is clicked~~
 - ~~[ ] It should reset the table to page 1 when apply is clicked~~
-
-## Sequelize hooks
-- [ ] UrlHistory table is populated in database
 
 ## Directory - filter & sort panel
 - ~[ ] It should show search results after the user types in a search query~
@@ -131,12 +148,10 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~[ ] It should reset search result and reset filter when reset button is clicked~
 
 ## Directory - desktop view
-- [ ] It should redirect to the short url link when the row is clicked for active link
 - ~[ ] It should underline the user email when hovering on the email~
 - ~[ ] It should copy the user's email when click on the email~
 
 ## Directory - mobile view
-- [ ] It should redirect to the short url link when the redirect icon is clicked for active link in bottom mobile panel
 - ~[ ] It should open the bottom mobile panel when row is clicked~
 - ~[ ] It should copy the user email when user icon clicked in the bottom mobile panel~
 
