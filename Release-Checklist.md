@@ -116,29 +116,29 @@ The checks that are strike-through are either covered by end to end tests or unu
 - [ ] UrlHistory table is populated in database
 
 ## Directory - filter & sort panel
-- [ ] It should show search results after the user types in a search query
-- [ ] It should change the url in the address bar after the user stops typing in the search input box
-- [ ] It should reset search result when toggle between keyword and email filter
-- [ ] It should show default search results by keyword, sort by recency, with all states, both url and file types
-- [ ] It should show search results by url when search by keyword
-- [ ] It should show search results by email when search by email
-- [ ] It should show search results in order of recency when recency sort order is chosen
-- [ ] It should show search results in order of popularity when popularity sort order is chosen
-- [ ] It should show search results by active when filter by active
-- [ ] It should show search results by inactive when filter by inactive
-- [ ] It should show search results by file when filter by file
-- [ ] It should show search results by url when filter by url
-- [ ] It should reset search result and reset filter when reset button is clicked
+~- [ ] It should show search results after the user types in a search query~
+~- [ ] It should change the url in the address bar after the user stops typing in the search input box~
+~- [ ] It should reset search result when toggle between keyword and email filter~
+~- [ ] It should show default search results by keyword, sort by recency, with all states, both url and file types~
+~- [ ] It should show search results by url when search by keyword~
+~- [ ] It should show search results by email when search by email~
+~- [ ] It should show search results in order of recency when recency sort order is chosen~
+~- [ ] It should show search results in order of popularity when popularity sort order is chosen~
+~- [ ] It should show search results by active when filter by active~
+~- [ ] It should show search results by inactive when filter by inactive~
+~- [ ] It should show search results by file when filter by file~
+~- [ ] It should show search results by url when filter by url~
+~- [ ] It should reset search result and reset filter when reset button is clicked~
 
 ## Directory - desktop view
 - [ ] It should redirect to the short url link when the row is clicked for active link
-- [ ] It should underline the user email when hovering on the email
-- [ ] It should copy the user's email when click on the email
+~- [ ] It should underline the user email when hovering on the email~
+~- [ ] It should copy the user's email when click on the email~
 
 ## Directory - mobile view
-- [ ] It should open the bottom mobile panel when row is clicked
 - [ ] It should redirect to the short url link when the redirect icon is clicked for active link in bottom mobile panel
-- [ ] It should copy the user email when user icon clicked in the bottom mobile panel
+~- [ ] It should open the bottom mobile panel when row is clicked~
+~- [ ] It should copy the user email when user icon clicked in the bottom mobile panel~
 
 # Checks that shouldn't block release even if failed
 
