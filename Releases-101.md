@@ -50,12 +50,12 @@ GoGov adopts the Git flow branching strategy. If you're unfamiliar with this bra
 - Have your release notes ready. 
 - Hop on a video call with at least 1 other engineer. This only applies if there are sufficient engineers on the product team, of course.
 - Run through the additional release notes on the PR. Do you have any migrations to perform on the production database? Do you have to add new environment variables to the production environment? Do you need to add new pieces of infrastructure/third-party integrations? Do you have specialised manual tests to run on staging environment for a sanity check?
-- When ready, merge the `release-x.xx` branch into `release`. Wait for GitHub Actions to build and deploy.
+- When ready, merge the `release-x.xx` branch into `release` by merge commit. Wait for GitHub Actions to build and deploy.
 - Once the application has been updated, run through the manual tests in the release notes on the production environment.
-- If everything is fine, merge the `release-x.xx` branch back into `develop`.
+- If everything is fine, merge the `release-x.xx` branch back into `develop` by merge commit.
 - If things are not fine, perform a manual rollback by going into the AWS console and deploying a previous version of the application on EB. We have three environments on EB to roll back on.
 
 
 #### Post-release
-- After verifying that the production environment is stable for a few days, merge the `release-x.xx` branch into `master`
+- After verifying that the production environment is stable for a few days, merge the `release-x.xx` branch into `master` by merge commit.
 
