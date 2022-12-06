@@ -16,6 +16,12 @@ The diagram below shows a Gitflow setup similar to the one described above.
 
 <img width="663" alt="Screenshot 2022-06-23 at 15 53 32" src="https://user-images.githubusercontent.com/39231249/175316170-d87c6e85-4111-4b3a-a58a-6ac1f627f003.png">
 
+### Merge strategy
+
+Feature PRs are to be merged into the `develop` branch using squash and merge. This will make us lose visibility of the individual commits, making it harder to cherry pick or revert them. As such, PRs should do only one thing at a time, and we should avoid lumping multiple features into a single PR.
+
+Release PRs from the `release-<version_number>` branch are strictly to be merged by **merge commit only**. 
+
 ### CI/ CD environment
 We use GitHub Actions to manage our CI/ CD. [Link to our GitHub Actions workflow](https://github.com/opengovsg/GoGovSG/blob/develop/.github/workflows/ci.yml).
 
