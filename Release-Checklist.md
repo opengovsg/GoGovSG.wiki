@@ -59,6 +59,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 - [ ] After uploading bulk file, links should be created immediately with success popup.
 - [ ] After uploading bulk file, page should refresh immediately with new links.
 - [ ] If bulk QR code is activated, in progress status bar should appear after uploading bulk file.
+- [ ] If bulk QR code is activated, in progress status bar should change to green within 2 mins after uploading bulk file.
 
 # Deprecated tests (tests that have been automated or are no longer relevant)
 
