@@ -55,6 +55,10 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## Directory - mobile view
 - [ ] It should redirect to the short url link when the redirect icon is clicked for active link in bottom mobile panel
 
+## Bulk upload
+- [ ] After uploading bulk file, links should be created immediately with success popup.
+- [ ] After uploading bulk file, page should refresh immediately with new links.
+
 # Deprecated tests (tests that have been automated or are no longer relevant)
 
 ## Login page
