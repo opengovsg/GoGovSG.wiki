@@ -46,8 +46,9 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## User page - Sort & Filter
 - [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply
 
-## Sequelize hooks
-- [ ] UrlHistory table is populated in database
+## Link audit
+- [ ] Changing the shortUrl state from ACTIVE to INACTIVE should be shown in Link Audit history
+- [ ] Changing the longUrl should be shown in Link Audit history
 
 ## Directory - desktop view
 - [ ] It should redirect to the short url link when the row is clicked for active link
