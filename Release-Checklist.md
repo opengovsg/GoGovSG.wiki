@@ -46,10 +46,6 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## User page - Sort & Filter
 - [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply
 
-## Link audit
-- [ ] Changing the shortUrl state from ACTIVE to INACTIVE should be shown in Link Audit history
-- [ ] Changing the longUrl should be shown in Link Audit history
-
 ## Directory - desktop view
 - [ ] It should redirect to the short url link when the row is clicked for active link
 
@@ -97,6 +93,11 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] Searching on the user page search bar shows links that are relevant to the search term.~~
 - ~~[ ] Toggling the link to not be searchable would hide it from search~~
 - ~~[ ] Toggling the link to be searchable would allow it to be searchable~~
+
+## Link audit
+- ~~[ ] Changing the shortUrl state from ACTIVE to INACTIVE should be shown in Link Audit history~~
+- ~~[ ] Changing the longUrl should be shown in Link Audit history~~
+
 
 ## Transition page
 *You may need to clear your cookies before testing this segment.*
