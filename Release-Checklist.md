@@ -23,13 +23,6 @@ The checks that are strike-through are either covered by end to end tests or unu
 - [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
 - [ ] Banner follows scroll
 
-## Redirection
-- [ ] It should redirect to the long url when short url is active
-- [ ] It should redirect to a 404 page when short url is inactive
-
-## Drawer, Editing and Toaster logic
-- [ ] It should redirect to the amended file immediately when the file is replaced (any caching for that short url is cleared)
-
 ## QR
 - [ ] Downloaded PNG QR code should be of width 1000px and height >= 1000px
 - [ ] Downloaded SVG QR code should work
@@ -94,6 +87,14 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## Link audit
 - ~~[ ] Changing the shortUrl state from ACTIVE to INACTIVE should be shown in Link Audit history~~
 - ~~[ ] Changing the longUrl should be shown in Link Audit history~~
+
+
+## Redirection
+- ~~[ ] It should redirect to the long url when short url is active~~
+- ~~[ ] It should redirect to a 404 page when short url is inactive~~
+
+## Drawer, Editing and Toaster logic
+- ~~[ ] It should redirect to the amended file immediately when the file is replaced (any caching for that short url is cleared)~~
 
 
 ## Transition page
