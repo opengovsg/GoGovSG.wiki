@@ -21,14 +21,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## User page
 - [ ] User message banner appears on top when USER_MESSAGE env var is set
 - [ ] Announcement modal appears when ANNOUNCEMENT_* env var is set
-- [ ] Ellipses are shown for very long links
 - [ ] Banner follows scroll
-
-## URL creation
-- [ ] It should prevent uploading when a [malicious file](https://www.webroot.com/blog/2018/09/05/eicar-common-false-positive-world/) is submitted
-
-## URL Searching and Download
-- [ ] Clicking on the download button downloads all links currently shown in the links table as a `.csv` file.
 
 ## Redirection
 - [ ] It should redirect to the long url when short url is active
@@ -42,9 +35,6 @@ The checks that are strike-through are either covered by end to end tests or unu
 - [ ] Downloaded SVG QR code should work
 - [ ] Scan the downloaded QR code in SVG to check that it points to the correct long url
 - [ ] Scan the downloaded QR code in PNG to check that it points to the correct long url
-
-## User page - Sort & Filter
-- [ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply
 
 ## Directory - desktop view
 - [ ] It should redirect to the short url link when the row is clicked for active link
@@ -74,6 +64,12 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] Shows the homepage if user does not have an existing session~~
 - ~~[ ] Redirects to /user if user has an existing session (ie logged in previously on the same browser)~~
 
+## User page
+- ~~[ ] Ellipses are shown for very long links~~
+
+## URL creation
+- ~~[ ] It should prevent uploading when a [malicious file](https://www.webroot.com/blog/2018/09/05/eicar-common-false-positive-world/) is submitted~~
+
 ## URL creation
 - ~~[ ] The create url modal opens when the "Create link" button is clicked.~~
 - ~~[ ] It should populate the short url input box on the create url modal with a random string when the refresh icon on the short url input box is pressed~~
@@ -93,6 +89,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 - ~~[ ] Searching on the user page search bar shows links that are relevant to the search term.~~
 - ~~[ ] Toggling the link to not be searchable would hide it from search~~
 - ~~[ ] Toggling the link to be searchable would allow it to be searchable~~
+- ~~[ ] Clicking on the download button downloads all links currently shown in the links table as a `.csv` file.~~
 
 ## Link audit
 - ~~[ ] Changing the shortUrl state from ACTIVE to INACTIVE should be shown in Link Audit history~~
@@ -132,6 +129,7 @@ The checks that are strike-through are either covered by end to end tests or unu
 ## User page - Sort & Filter
 - ~~[ ] Clicking on the button at the end of the search input should open the sort and filter panel~~
 - ~~[ ] Links should be sorted by their created time in descending order when enabling sort by `Date of creation` and clicking apply~~ 
+- ~~[ ] Links should be sorted by their number of clicks in descending order when enabling sort by `Most number of visits` and clicking apply~~
 - ~~[ ] Inactive links should be filtered out by checking only `Active` and clicking apply~~
 - ~~[ ] Active links should be filtered out by checking only `Inactive` and clicking apply~~
 - ~~[ ] File links should be filtered out by checking only `Link` and clicking apply~~
