@@ -47,7 +47,7 @@ GoGov adopts the Git flow branching strategy. If you're unfamiliar with this bra
 - Run through the checklist of tests on the go gov staging environment. We can skip running tests on edu and health staging.
 
 #### 3.30pm of release day [Release]
-- Have your release notes ready. 
+- Have your release notes ready. The release notes should be auto-generated and added to `CHANGELOG.md`.
 - Hop on a video call with at least 1 other engineer. This only applies if there are sufficient engineers on the product team, of course.
 - Run through the additional release notes on the PR. Do you have any migrations to perform on the production database? Do you have to add new environment variables to the production environment? Do you need to add new pieces of infrastructure/third-party integrations? Do you have specialised manual tests to run on staging environment for a sanity check?
 - When ready, merge the `release-x.xx` branch into `release` by merge commit. Wait for GitHub Actions to build and deploy.
