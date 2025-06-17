@@ -44,7 +44,7 @@ GoGov adopts the Git flow branching strategy. If you're unfamiliar with this bra
 - Push tags to GitHub using `git push --tags`
 - Make three pull requests. One from `release-x.xx` -> `release`, one from `release-x.xx` -> `develop` and lastly from from `release-x.xx` -> `master`. The reason why we merge to `release` is because our GitHub Actions deploys changes to the AWS production environment from our `release` branch.
 - Copy the [Release Checklist](https://github.com/opengovsg/GoGovSG/wiki/Release-Checklist) tests into the `release-x.xx` -> `release` PR, and add any additional release notes on migrations, new environment variables, new infrastructure, special tests and so on. Sample notes: https://github.com/opengovsg/GoGovSG/pull/1813
-- Run through the checklist of tests on the staging environment.
+- Run through the checklist of tests on the go gov staging environment. We can skip running tests on edu and health staging.
 
 #### 3.30pm of release day [Release]
 - Have your release notes ready. 
